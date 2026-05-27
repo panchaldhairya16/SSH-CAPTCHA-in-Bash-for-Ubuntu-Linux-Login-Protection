@@ -1,5 +1,3 @@
-# SSH-CAPTCHA-in-Bash-for-Ubuntu-Linux-Login-Protection
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=SSH+CAPTCHA+in+Bash;Block+Bots.+Protect+Servers.;Human+Verification+at+Login." alt="Typing SVG" />
